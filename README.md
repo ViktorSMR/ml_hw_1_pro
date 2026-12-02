@@ -1,6 +1,6 @@
 # Прогноз стоимости подержанных автомобилей (ДЗ №1, pro)
 
-**Приложение:** 
+**Приложение:** https://mlhw1pro-qcvhpgjsfma3utslkwalyi.streamlit.app/
 
 **Запуск:**
 ```bash
